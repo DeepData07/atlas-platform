@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "service": "gateway",
+    "summary": "Upstream timeout during peak traffic; retry volume increased",
+    "severity": "high"
+  },
+  {
+    "id": 2,
+    "service": "worker",
+    "summary": "Queue backlog after consumer restart; processing latency increased",
+    "severity": "medium"
+  },
+  {
+    "id": 3,
+    "service": "storage",
+    "summary": "Database connection pool saturation and request timeout",
+    "severity": "critical"
+  },
+  {
+    "id": 4,
+    "service": "gateway",
+    "summary": "Expired certificate blocked external requests",
+    "severity": "high"
+  },
+  {
+    "id": 5,
+    "service": "inference",
+    "summary": "Model response latency increased following rollout",
+    "severity": "medium"
+  },
+  {
+    "id": 6,
+    "service": "collector",
+    "summary": "Telemetry ingestion delayed by malformed batch",
+    "severity": "low"
+  }
+]

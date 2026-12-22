@@ -1,0 +1,9 @@
+services:
+  atlas:
+    build: .
+    ports:
+      - '127.0.0.1:8000:8000'
+    volumes:
+      - atlas-data:/app/data
+volumes:
+  atlas-data:
