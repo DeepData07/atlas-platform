@@ -6,3 +6,4 @@
 so still not clear what codebse we hve what is there, what ishapen and how
 leanred thing - add file, commit, and push thats all, also leanred i did git add *, s error came gitingore have data filder so git to know i cant add this, then i added this file individualy
 scared beause even dummy test code couldnt undertandmuch, tech me in once and for ll, how to prpejcced with such new proejct nd undertandn all this things whats appenign and how and all...
+fixed the branch chnge issue and eared baout merge
